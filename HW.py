@@ -1,0 +1,6 @@
+print("Birthday List")
+print("1. Anvi: 19th February")
+print("2. Aishini: 25th October")
+print("3. Anweshaa: 24th October")
+print("4. Krishika: 15th April")
+print("5. Sara: 4th October")
